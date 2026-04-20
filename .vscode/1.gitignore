@@ -1,0 +1,9 @@
+# Thư mục biên dịch của VS Code và Java
+bin/
+*.class
+
+# Cấu hình cài đặt riêng của VS Code
+.vscode/
+
+# File rác hệ thống của macOS
+.DS_Store
